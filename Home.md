@@ -4,15 +4,15 @@ Esta es la estructura (relevante) del proyecto:<br/>
 <pre>
 .
 ├── server
-│   └── main.py
+│   └── <a href="https://github.com/margual56/WSN-Redes2/wiki/main.py">main.py</a> - Servidor intermedio y central
 │   └── requirements.txt
 ├── client
-│   └── Client.py
+│   └── Client.py - Cliente de pruebas
 │   └── Windows
-│       └── client_pc.py
+│       └── client_pc.py - Cliente para windows
 │   └── Arduino
-│       └── client.ino
+│       └── client.ino - Cliente para arduino
 ├── visualization
-│   └── Load.py
+│   └── Load.py - Visualización de los datos almacenados en la base de datos
 └── README.md
 </pre>
