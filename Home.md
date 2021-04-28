@@ -14,5 +14,5 @@ Esta es la estructura (relevante) del proyecto:<br/>
 │       └── client.ino - Cliente para arduino
 ├── visualization
 │   └── Load.py - Visualización de los datos almacenados en la base de datos
-└── README.md
+└── <a hred="https://github.com/margual56/WSN-Redes2/blob/6ec304e1d0ba57f0f1ae03e4210501e1572d3668/README.md">README.md</a>
 </pre>
