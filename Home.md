@@ -7,7 +7,7 @@ Esta es la estructura (relevante) del proyecto:<br/>
 │   └── <a href="https://github.com/margual56/WSN-Redes2/wiki/main.py">main.py</a> - Servidor intermedio y central
 │   └── requirements.txt
 ├── client
-│   └── Client.py - Cliente de pruebas
+│   └── <a href="https://github.com/margual56/WSN-Redes2/wiki/Client.py">Client.py</a> - Cliente de pruebas
 │   └── Windows
 │       └── client_pc.py - Cliente para windows
 │   └── Arduino
