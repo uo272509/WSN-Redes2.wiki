@@ -1,0 +1,1 @@
+Cliente de pruebas. Ni más ni menos. Tiene unos datos de prueba simplones. Ejecuta el servidor local y luego, desde el mismo ordenador, ejecuta este cliente. Si no te da problemas, todo funciona correctamente.
