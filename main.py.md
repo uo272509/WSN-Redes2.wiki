@@ -15,6 +15,6 @@ Una vez todos los paquetes estén instalados, sólo tienes que ejecutar el archi
 
 A partir de este momento, todo funciona de forma autónoma. Te puedes comunicar con el servidor a través de la REST API, usando las direcciones:
 * `/getid` [GET]: Devuelve el ID asignado a la máquina que mandó la petición. También almacena en la base de datos el dispositivo para futuras consultas y referencias desde los datos, junto con su IP y su shard, si tiene.
-* `receive_data` [POST]: Recive datos de un sensor u otro servidor, los parsea, los almacena en la base de datos y si hay definido un servidor central, reenvía los datos.
+* `/receive_data` [POST]: Recive datos de un sensor u otro servidor, los parsea, los almacena en la base de datos y si hay definido un servidor central, reenvía los datos.
 
 Cuando se para el servidor, se cierran tanto la base de datos como el archivo de logging de forma automática.
